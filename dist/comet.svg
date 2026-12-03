@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 225" width="875" height="225" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions swept up by a comet</title>
-<desc id="d">217 contributions on 17 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
+<desc id="d">228 contributions on 17 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
 <defs><radialGradient id="bg" cx="0.72" cy="0.2" r="1"><stop offset="0" stop-color="#160a1c"/><stop offset="0.45" stop-color="#05060d"/><stop offset="1" stop-color="#000000"/></radialGradient><radialGradient id="neb" r="0.5"><stop offset="0" stop-color="#ff5a1f" stop-opacity="0.16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient><radialGradient id="neb2" r="0.5"><stop offset="0" stop-color="#3a6bff" stop-opacity="0.14"/><stop offset="1" stop-color="#3a6bff" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9f1c" stop-opacity="0"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0.07"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="225" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -57,7 +57,7 @@
     @keyframes be52_0 { 0%, 65.54% { transform: scale(0.2); opacity: 0; } 65.75% { transform: scale(0.6); opacity: 1; } 69.05%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes e52_1 { 0%, 64.74% { fill: #1c4f7a; } 64.95% { fill: #ffffff; } 65.65%, 99.00% { fill: #0b0f19; } 100% { fill: #1c4f7a; } }
     @keyframes be52_1 { 0%, 64.74% { transform: scale(0.2); opacity: 0; } 64.95% { transform: scale(0.6); opacity: 1; } 68.25%, 100% { transform: scale(2.8); opacity: 0; } }
-    @keyframes e52_3 { 0%, 63.14% { fill: #1c4f7a; } 63.35% { fill: #ffffff; } 64.05%, 99.00% { fill: #0b0f19; } 100% { fill: #1c4f7a; } }
+    @keyframes e52_3 { 0%, 63.14% { fill: #2a7fc0; } 63.35% { fill: #ffffff; } 64.05%, 99.00% { fill: #0b0f19; } 100% { fill: #2a7fc0; } }
     @keyframes be52_3 { 0%, 63.14% { transform: scale(0.2); opacity: 0; } 63.35% { transform: scale(0.6); opacity: 1; } 66.65%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes g22 { 0%, 56.27% { opacity: 0; } 56.77%, 100% { opacity: 1; } }
     @keyframes g21 { 0%, 55.89% { opacity: 0; } 56.39%, 100% { opacity: 1; } }
@@ -481,8 +481,9 @@
 <rect x="820" y="73" width="11" height="11" rx="2" fill="#1c4f7a" filter="url(#glow)" style="animation: e52_1 8.50s linear infinite"/>
 <circle class="boom" cx="825.5" cy="78.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_1 8.50s linear infinite"/>
 <rect x="820" y="88" width="11" height="11" rx="2" fill="#0b0f19" stroke="#16203a" stroke-width="0.6"/>
-<rect x="820" y="103" width="11" height="11" rx="2" fill="#1c4f7a" filter="url(#glow)" style="animation: e52_3 8.50s linear infinite"/>
+<rect x="820" y="103" width="11" height="11" rx="2" fill="#2a7fc0" filter="url(#glow)" style="animation: e52_3 8.50s linear infinite"/>
 <circle class="boom" cx="825.5" cy="108.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_3 8.50s linear infinite"/>
+<rect x="820" y="118" width="11" height="11" rx="2" fill="#0b0f19" stroke="#16203a" stroke-width="0.6"/>
 <g class="seg" style="animation-delay: 0.789s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 0.789s"><circle r="1.2" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.753s; animation: crawl 8.50s linear infinite both, g21 8.50s linear infinite both; animation-delay: 0.753s"><circle r="1.4" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.717s; animation: crawl 8.50s linear infinite both, g20 8.50s linear infinite both; animation-delay: 0.717s"><circle r="1.7" fill="#8f1b1f" opacity="0.25" filter="url(#glow)"/></g>
@@ -507,7 +508,7 @@
 <g class="seg" style="animation-delay: 0.036s"><circle r="6.0" fill="#fffbe8" opacity="0.96" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><circle r="6.2" fill="#fffbe8" opacity="1.00" filter="url(#glow)"/><circle r="11" fill="#ff9f1c" opacity="0.22"/><circle r="3.2" fill="#ffffff"/></g>
 <text class="k" x="835" y="189" text-anchor="end">ONE YEAR  //  EVERY CELL A DAY I SHIPPED</text>
-<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">217</text>
+<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">228</text>
 <text class="k" x="158" y="189">TARGETS</text><text class="v" x="158" y="208">17</text>
 <text class="k" x="276" y="189">LONGEST RUN</text><text class="v" x="276" y="208">8 d</text>
 <text class="k" x="394" y="189">CURRENT RUN</text><text class="v" x="394" y="208">1 d</text>
