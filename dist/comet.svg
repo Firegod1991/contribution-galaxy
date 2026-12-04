@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 225" width="875" height="225" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions swept up by a comet</title>
-<desc id="d">228 contributions on 17 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
+<desc id="d">230 contributions on 19 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
 <defs><radialGradient id="bg" cx="0.72" cy="0.2" r="1"><stop offset="0" stop-color="#160a1c"/><stop offset="0.45" stop-color="#05060d"/><stop offset="1" stop-color="#000000"/></radialGradient><radialGradient id="neb" r="0.5"><stop offset="0" stop-color="#ff5a1f" stop-opacity="0.16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient><radialGradient id="neb2" r="0.5"><stop offset="0" stop-color="#3a6bff" stop-opacity="0.14"/><stop offset="1" stop-color="#3a6bff" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9f1c" stop-opacity="0"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0.07"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="225" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -19,7 +19,7 @@
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
     .scan { animation: scan 8.50s linear infinite; }
     @keyframes scan { 0% { transform: translateY(0); } 100% { transform: translateY(225px); } }
-    .seg { offset-path: path('M0.5 108.5 L315.5 108.5 L315.5 138.5 L645.5 138.5 L645.5 78.5 L645.5 63.5 L690.5 63.5 L690.5 93.5 L795.5 93.5 L795.5 78.5 L795.5 63.5 L810.5 63.5 L810.5 78.5 L810.5 93.5 L810.5 108.5 L810.5 123.5 L810.5 138.5 L810.5 153.5 L780.5 153.5 L825.5 153.5 L825.5 108.5 L825.5 78.5 L825.5 63.5 L920.0 63.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
+    .seg { offset-path: path('M0.5 108.5 L315.5 108.5 L315.5 138.5 L645.5 138.5 L645.5 78.5 L645.5 63.5 L690.5 63.5 L690.5 93.5 L795.5 93.5 L795.5 78.5 L795.5 63.5 L810.5 63.5 L810.5 78.5 L810.5 93.5 L810.5 108.5 L810.5 123.5 L810.5 138.5 L810.5 153.5 L780.5 153.5 L825.5 153.5 L825.5 138.5 L825.5 123.5 L825.5 108.5 L825.5 78.5 L825.5 63.5 L920.0 63.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
     @keyframes crawl { 0% { offset-distance: 0%; } 70.59%, 100% { offset-distance: 100%; } }
     .blink { animation: blink 1.4s steps(2, start) infinite; }
     @keyframes blink { to { visibility: hidden; } }
@@ -59,9 +59,15 @@
     @keyframes be52_1 { 0%, 64.74% { transform: scale(0.2); opacity: 0; } 64.95% { transform: scale(0.6); opacity: 1; } 68.25%, 100% { transform: scale(2.8); opacity: 0; } }
     @keyframes e52_3 { 0%, 63.14% { fill: #2a7fc0; } 63.35% { fill: #ffffff; } 64.05%, 99.00% { fill: #0b0f19; } 100% { fill: #2a7fc0; } }
     @keyframes be52_3 { 0%, 63.14% { transform: scale(0.2); opacity: 0; } 63.35% { transform: scale(0.6); opacity: 1; } 66.65%, 100% { transform: scale(2.8); opacity: 0; } }
-    @keyframes g22 { 0%, 56.27% { opacity: 0; } 56.77%, 100% { opacity: 1; } }
-    @keyframes g21 { 0%, 55.89% { opacity: 0; } 56.39%, 100% { opacity: 1; } }
-    @keyframes g20 { 0%, 54.71% { opacity: 0; } 55.21%, 100% { opacity: 1; } }
+    @keyframes e52_4 { 0%, 62.34% { fill: #1c4f7a; } 62.55% { fill: #ffffff; } 63.25%, 99.00% { fill: #0b0f19; } 100% { fill: #1c4f7a; } }
+    @keyframes be52_4 { 0%, 62.34% { transform: scale(0.2); opacity: 0; } 62.55% { transform: scale(0.6); opacity: 1; } 65.85%, 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes e52_5 { 0%, 61.54% { fill: #1c4f7a; } 61.75% { fill: #ffffff; } 62.45%, 99.00% { fill: #0b0f19; } 100% { fill: #1c4f7a; } }
+    @keyframes be52_5 { 0%, 61.54% { transform: scale(0.2); opacity: 0; } 61.75% { transform: scale(0.6); opacity: 1; } 65.05%, 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes g24 { 0%, 55.42% { opacity: 0; } 55.92%, 100% { opacity: 1; } }
+    @keyframes g23 { 0%, 55.05% { opacity: 0; } 55.55%, 100% { opacity: 1; } }
+    @keyframes g22 { 0%, 53.87% { opacity: 0; } 54.37%, 100% { opacity: 1; } }
+    @keyframes g21 { 0%, 53.49% { opacity: 0; } 53.99%, 100% { opacity: 1; } }
+    @keyframes g20 { 0%, 53.11% { opacity: 0; } 53.61%, 100% { opacity: 1; } }
     @keyframes g19 { 0%, 50.34% { opacity: 0; } 50.84%, 100% { opacity: 1; } }
     @keyframes g18 { 0%, 49.16% { opacity: 0; } 49.66%, 100% { opacity: 1; } }
     @keyframes g17 { 0%, 48.79% { opacity: 0; } 49.29%, 100% { opacity: 1; } }
@@ -483,33 +489,38 @@
 <rect x="820" y="88" width="11" height="11" rx="2" fill="#0b0f19" stroke="#16203a" stroke-width="0.6"/>
 <rect x="820" y="103" width="11" height="11" rx="2" fill="#2a7fc0" filter="url(#glow)" style="animation: e52_3 8.50s linear infinite"/>
 <circle class="boom" cx="825.5" cy="108.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_3 8.50s linear infinite"/>
-<rect x="820" y="118" width="11" height="11" rx="2" fill="#0b0f19" stroke="#16203a" stroke-width="0.6"/>
-<g class="seg" style="animation-delay: 0.789s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 0.789s"><circle r="1.2" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.753s; animation: crawl 8.50s linear infinite both, g21 8.50s linear infinite both; animation-delay: 0.753s"><circle r="1.4" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.717s; animation: crawl 8.50s linear infinite both, g20 8.50s linear infinite both; animation-delay: 0.717s"><circle r="1.7" fill="#8f1b1f" opacity="0.25" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.682s; animation: crawl 8.50s linear infinite both, g19 8.50s linear infinite both; animation-delay: 0.682s"><circle r="1.9" fill="#8f1b1f" opacity="0.25" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.646s; animation: crawl 8.50s linear infinite both, g18 8.50s linear infinite both; animation-delay: 0.646s"><circle r="2.1" fill="#b8231a" opacity="0.25" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.610s; animation: crawl 8.50s linear infinite both, g17 8.50s linear infinite both; animation-delay: 0.610s"><circle r="2.3" fill="#b8231a" opacity="0.29" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.574s; animation: crawl 8.50s linear infinite both, g16 8.50s linear infinite both; animation-delay: 0.574s"><circle r="2.6" fill="#d6301a" opacity="0.33" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.538s; animation: crawl 8.50s linear infinite both, g15 8.50s linear infinite both; animation-delay: 0.538s"><circle r="2.8" fill="#d6301a" opacity="0.38" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.502s; animation: crawl 8.50s linear infinite both, g14 8.50s linear infinite both; animation-delay: 0.502s"><circle r="3.0" fill="#f2421b" opacity="0.42" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.466s; animation: crawl 8.50s linear infinite both, g13 8.50s linear infinite both; animation-delay: 0.466s"><circle r="3.2" fill="#f2421b" opacity="0.46" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.430s; animation: crawl 8.50s linear infinite both, g12 8.50s linear infinite both; animation-delay: 0.430s"><circle r="3.5" fill="#ff5a1f" opacity="0.50" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.395s; animation: crawl 8.50s linear infinite both, g11 8.50s linear infinite both; animation-delay: 0.395s"><circle r="3.7" fill="#ff5a1f" opacity="0.54" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.359s; animation: crawl 8.50s linear infinite both, g10 8.50s linear infinite both; animation-delay: 0.359s"><circle r="3.9" fill="#ff7a1a" opacity="0.58" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.323s; animation: crawl 8.50s linear infinite both, g9 8.50s linear infinite both; animation-delay: 0.323s"><circle r="4.2" fill="#ff9f1c" opacity="0.62" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.287s; animation: crawl 8.50s linear infinite both, g8 8.50s linear infinite both; animation-delay: 0.287s"><circle r="4.4" fill="#ff9f1c" opacity="0.67" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.251s; animation: crawl 8.50s linear infinite both, g7 8.50s linear infinite both; animation-delay: 0.251s"><circle r="4.6" fill="#ffb347" opacity="0.71" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.215s; animation: crawl 8.50s linear infinite both, g6 8.50s linear infinite both; animation-delay: 0.215s"><circle r="4.8" fill="#ffb347" opacity="0.75" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.179s"><circle r="5.1" fill="#ffd166" opacity="0.79" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.143s"><circle r="5.3" fill="#ffd166" opacity="0.83" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.108s"><circle r="5.5" fill="#fff1b0" opacity="0.88" filter="url(#glow)"/></g>
-<g class="seg" style="animation-delay: 0.072s"><circle r="5.7" fill="#fff1b0" opacity="0.92" filter="url(#glow)"/></g>
+<rect x="820" y="118" width="11" height="11" rx="2" fill="#1c4f7a" filter="url(#glow)" style="animation: e52_4 8.50s linear infinite"/>
+<circle class="boom" cx="825.5" cy="123.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_4 8.50s linear infinite"/>
+<rect x="820" y="133" width="11" height="11" rx="2" fill="#1c4f7a" filter="url(#glow)" style="animation: e52_5 8.50s linear infinite"/>
+<circle class="boom" cx="825.5" cy="138.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_5 8.50s linear infinite"/>
+<g class="seg" style="animation-delay: 0.861s; animation: crawl 8.50s linear infinite both, g24 8.50s linear infinite both; animation-delay: 0.861s"><circle r="1.2" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.825s; animation: crawl 8.50s linear infinite both, g23 8.50s linear infinite both; animation-delay: 0.825s"><circle r="1.4" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.789s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 0.789s"><circle r="1.6" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.753s; animation: crawl 8.50s linear infinite both, g21 8.50s linear infinite both; animation-delay: 0.753s"><circle r="1.8" fill="#8f1b1f" opacity="0.25" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.717s; animation: crawl 8.50s linear infinite both, g20 8.50s linear infinite both; animation-delay: 0.717s"><circle r="2.0" fill="#8f1b1f" opacity="0.25" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.682s; animation: crawl 8.50s linear infinite both, g19 8.50s linear infinite both; animation-delay: 0.682s"><circle r="2.2" fill="#b8231a" opacity="0.27" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.646s; animation: crawl 8.50s linear infinite both, g18 8.50s linear infinite both; animation-delay: 0.646s"><circle r="2.5" fill="#b8231a" opacity="0.31" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.610s; animation: crawl 8.50s linear infinite both, g17 8.50s linear infinite both; animation-delay: 0.610s"><circle r="2.7" fill="#d6301a" opacity="0.35" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.574s; animation: crawl 8.50s linear infinite both, g16 8.50s linear infinite both; animation-delay: 0.574s"><circle r="2.9" fill="#d6301a" opacity="0.38" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.538s; animation: crawl 8.50s linear infinite both, g15 8.50s linear infinite both; animation-delay: 0.538s"><circle r="3.1" fill="#f2421b" opacity="0.42" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.502s; animation: crawl 8.50s linear infinite both, g14 8.50s linear infinite both; animation-delay: 0.502s"><circle r="3.3" fill="#f2421b" opacity="0.46" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.466s; animation: crawl 8.50s linear infinite both, g13 8.50s linear infinite both; animation-delay: 0.466s"><circle r="3.5" fill="#ff5a1f" opacity="0.50" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.430s; animation: crawl 8.50s linear infinite both, g12 8.50s linear infinite both; animation-delay: 0.430s"><circle r="3.7" fill="#ff5a1f" opacity="0.54" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.395s; animation: crawl 8.50s linear infinite both, g11 8.50s linear infinite both; animation-delay: 0.395s"><circle r="3.9" fill="#ff7a1a" opacity="0.58" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.359s; animation: crawl 8.50s linear infinite both, g10 8.50s linear infinite both; animation-delay: 0.359s"><circle r="4.1" fill="#ff7a1a" opacity="0.62" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.323s; animation: crawl 8.50s linear infinite both, g9 8.50s linear infinite both; animation-delay: 0.323s"><circle r="4.3" fill="#ff9f1c" opacity="0.65" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.287s; animation: crawl 8.50s linear infinite both, g8 8.50s linear infinite both; animation-delay: 0.287s"><circle r="4.5" fill="#ff9f1c" opacity="0.69" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.251s; animation: crawl 8.50s linear infinite both, g7 8.50s linear infinite both; animation-delay: 0.251s"><circle r="4.7" fill="#ffb347" opacity="0.73" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.215s; animation: crawl 8.50s linear infinite both, g6 8.50s linear infinite both; animation-delay: 0.215s"><circle r="5.0" fill="#ffb347" opacity="0.77" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.179s"><circle r="5.2" fill="#ffd166" opacity="0.81" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.143s"><circle r="5.4" fill="#ffd166" opacity="0.85" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.108s"><circle r="5.6" fill="#fff1b0" opacity="0.88" filter="url(#glow)"/></g>
+<g class="seg" style="animation-delay: 0.072s"><circle r="5.8" fill="#fff1b0" opacity="0.92" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.036s"><circle r="6.0" fill="#fffbe8" opacity="0.96" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><circle r="6.2" fill="#fffbe8" opacity="1.00" filter="url(#glow)"/><circle r="11" fill="#ff9f1c" opacity="0.22"/><circle r="3.2" fill="#ffffff"/></g>
 <text class="k" x="835" y="189" text-anchor="end">ONE YEAR  //  EVERY CELL A DAY I SHIPPED</text>
-<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">228</text>
-<text class="k" x="158" y="189">TARGETS</text><text class="v" x="158" y="208">17</text>
+<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">230</text>
+<text class="k" x="158" y="189">TARGETS</text><text class="v" x="158" y="208">19</text>
 <text class="k" x="276" y="189">LONGEST RUN</text><text class="v" x="276" y="208">8 d</text>
-<text class="k" x="394" y="189">CURRENT RUN</text><text class="v" x="394" y="208">1 d</text>
+<text class="k" x="394" y="189">CURRENT RUN</text><text class="v" x="394" y="208">3 d</text>
 </g></svg>
