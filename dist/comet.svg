@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 225" width="875" height="225" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions swept up by a comet</title>
-<desc id="d">230 contributions on 19 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
+<desc id="d">231 contributions on 19 days. A burning comet flies the contribution grid and swallows every lit square.</desc>
 <defs><radialGradient id="bg" cx="0.72" cy="0.2" r="1"><stop offset="0" stop-color="#160a1c"/><stop offset="0.45" stop-color="#05060d"/><stop offset="1" stop-color="#000000"/></radialGradient><radialGradient id="neb" r="0.5"><stop offset="0" stop-color="#ff5a1f" stop-opacity="0.16"/><stop offset="1" stop-color="#ff5a1f" stop-opacity="0"/></radialGradient><radialGradient id="neb2" r="0.5"><stop offset="0" stop-color="#3a6bff" stop-opacity="0.14"/><stop offset="1" stop-color="#3a6bff" stop-opacity="0"/></radialGradient><linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9f1c" stop-opacity="0"/><stop offset="1" stop-color="#ff9f1c" stop-opacity="0.07"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="225" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -493,6 +493,7 @@
 <circle class="boom" cx="825.5" cy="123.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_4 8.50s linear infinite"/>
 <rect x="820" y="133" width="11" height="11" rx="2" fill="#1c4f7a" filter="url(#glow)" style="animation: e52_5 8.50s linear infinite"/>
 <circle class="boom" cx="825.5" cy="138.5" r="7" fill="none" stroke="#ffb347" stroke-width="1.6" style="transform-box: fill-box; transform-origin: center; opacity: 0; animation: be52_5 8.50s linear infinite"/>
+<rect x="820" y="148" width="11" height="11" rx="2" fill="#0b0f19" stroke="#16203a" stroke-width="0.6"/>
 <g class="seg" style="animation-delay: 0.861s; animation: crawl 8.50s linear infinite both, g24 8.50s linear infinite both; animation-delay: 0.861s"><circle r="1.2" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.825s; animation: crawl 8.50s linear infinite both, g23 8.50s linear infinite both; animation-delay: 0.825s"><circle r="1.4" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.789s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 0.789s"><circle r="1.6" fill="#6b1626" opacity="0.25" filter="url(#glow)"/></g>
@@ -519,7 +520,7 @@
 <g class="seg" style="animation-delay: 0.036s"><circle r="6.0" fill="#fffbe8" opacity="0.96" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><circle r="6.2" fill="#fffbe8" opacity="1.00" filter="url(#glow)"/><circle r="11" fill="#ff9f1c" opacity="0.22"/><circle r="3.2" fill="#ffffff"/></g>
 <text class="k" x="835" y="189" text-anchor="end">ONE YEAR  //  EVERY CELL A DAY I SHIPPED</text>
-<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">230</text>
+<text class="k" x="40" y="189">CONTRIBUTIONS</text><text class="v" x="40" y="208">231</text>
 <text class="k" x="158" y="189">TARGETS</text><text class="v" x="158" y="208">19</text>
 <text class="k" x="276" y="189">LONGEST RUN</text><text class="v" x="276" y="208">8 d</text>
 <text class="k" x="394" y="189">CURRENT RUN</text><text class="v" x="394" y="208">3 d</text>
