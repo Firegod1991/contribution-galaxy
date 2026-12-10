@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 203" width="875" height="203" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions eaten by a snake</title>
-<desc id="d">235 contributions on 22 days. A snake crawls the contribution grid and eats every lit square.</desc>
+<desc id="d">237 contributions on 24 days. A snake crawls the contribution grid and eats every lit square.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#070a10"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="203" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -9,52 +9,54 @@
     .v { fill: #e6edf3; font-size: 15px; font-weight: 700; }
     .t { fill: #e6edf3; font-size: 12px; font-weight: 700; letter-spacing: 2.6px; }
     .s { fill: #39d353; font-size: 9px; letter-spacing: 2px; }
-    .seg { offset-path: path('M0.5 96.5 L300.5 96.5 L300.5 126.5 L630.5 126.5 L630.5 66.5 L630.5 51.5 L675.5 51.5 L675.5 81.5 L780.5 81.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L795.5 66.5 L795.5 81.5 L795.5 96.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L810.5 111.5 L810.5 96.5 L810.5 66.5 L810.5 51.5 L825.5 51.5 L825.5 66.5 L765.5 66.5 L765.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
+    .seg { offset-path: path('M0.5 96.5 L300.5 96.5 L300.5 126.5 L630.5 126.5 L630.5 66.5 L630.5 51.5 L675.5 51.5 L675.5 81.5 L780.5 81.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L795.5 66.5 L795.5 81.5 L795.5 96.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L810.5 111.5 L810.5 96.5 L825.5 96.5 L825.5 81.5 L825.5 66.5 L810.5 66.5 L810.5 51.5 L825.5 51.5 L765.5 51.5 L765.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
     @keyframes crawl { 0% { offset-distance: 0%; } 70.59%, 100% { offset-distance: 100%; } }
     .blink { animation: blink 1.4s steps(2, start) infinite; }
     @keyframes blink { to { visibility: hidden; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .seg { display: none; } }
     
-    @keyframes e17_5 { 0%, 15.79% { fill: #0e4429; } 16.20%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e39_0 { 0%, 35.18% { fill: #0e4429; } 35.59%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e39_1 { 0%, 34.46% { fill: #0e4429; } 34.87%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e42_2 { 0%, 38.77% { fill: #0e4429; } 39.18%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e48_6 { 0%, 63.18% { fill: #39d353; } 63.59%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
-    @keyframes e49_0 { 0%, 45.23% { fill: #26a641; } 45.64%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
-    @keyframes e49_1 { 0%, 44.51% { fill: #26a641; } 44.92%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
-    @keyframes e49_2 { 0%, 43.79% { fill: #39d353; } 44.20%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
-    @keyframes e50_1 { 0%, 46.67% { fill: #39d353; } 47.08%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
-    @keyframes e50_2 { 0%, 47.38% { fill: #39d353; } 47.79%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
-    @keyframes e50_3 { 0%, 48.10% { fill: #006d32; } 48.51%, 99.00% { fill: #161b22; } 100% { fill: #006d32; } }
-    @keyframes e50_4 { 0%, 48.82% { fill: #0e4429; } 49.23%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e50_5 { 0%, 49.54% { fill: #0e4429; } 49.95%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e50_6 { 0%, 50.26% { fill: #26a641; } 50.67%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
-    @keyframes e51_0 { 0%, 55.28% { fill: #26a641; } 55.69%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
-    @keyframes e51_1 { 0%, 54.56% { fill: #0e4429; } 54.97%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e51_3 { 0%, 53.13% { fill: #006d32; } 53.54%, 99.00% { fill: #161b22; } 100% { fill: #006d32; } }
-    @keyframes e51_4 { 0%, 52.41% { fill: #0e4429; } 52.82%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e51_5 { 0%, 51.69% { fill: #0e4429; } 52.10%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e51_6 { 0%, 50.97% { fill: #0e4429; } 51.38%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e52_0 { 0%, 56.00% { fill: #0e4429; } 56.41%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes e52_1 { 0%, 56.72% { fill: #0e4429; } 57.13%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
-    @keyframes g22 { 0%, 39.64% { opacity: 0; } 40.14%, 100% { opacity: 1; } }
-    @keyframes g21 { 0%, 38.89% { opacity: 0; } 39.39%, 100% { opacity: 1; } }
-    @keyframes g20 { 0%, 38.85% { opacity: 0; } 39.35%, 100% { opacity: 1; } }
-    @keyframes g19 { 0%, 38.81% { opacity: 0; } 39.31%, 100% { opacity: 1; } }
-    @keyframes g18 { 0%, 38.77% { opacity: 0; } 39.27%, 100% { opacity: 1; } }
-    @keyframes g17 { 0%, 38.73% { opacity: 0; } 39.23%, 100% { opacity: 1; } }
-    @keyframes g16 { 0%, 38.69% { opacity: 0; } 39.19%, 100% { opacity: 1; } }
-    @keyframes g15 { 0%, 38.65% { opacity: 0; } 39.15%, 100% { opacity: 1; } }
-    @keyframes g14 { 0%, 38.61% { opacity: 0; } 39.11%, 100% { opacity: 1; } }
-    @keyframes g13 { 0%, 38.57% { opacity: 0; } 39.07%, 100% { opacity: 1; } }
-    @keyframes g12 { 0%, 38.53% { opacity: 0; } 39.03%, 100% { opacity: 1; } }
-    @keyframes g11 { 0%, 37.77% { opacity: 0; } 38.27%, 100% { opacity: 1; } }
-    @keyframes g10 { 0%, 37.73% { opacity: 0; } 38.23%, 100% { opacity: 1; } }
-    @keyframes g9 { 0%, 37.69% { opacity: 0; } 38.19%, 100% { opacity: 1; } }
-    @keyframes g8 { 0%, 33.35% { opacity: 0; } 33.85%, 100% { opacity: 1; } }
-    @keyframes g7 { 0%, 30.44% { opacity: 0; } 30.94%, 100% { opacity: 1; } }
-    @keyframes g6 { 0%, 30.40% { opacity: 0; } 30.90%, 100% { opacity: 1; } }
-    @keyframes g5 { 0%, 12.40% { opacity: 0; } 12.90%, 100% { opacity: 1; } }</style>
+    @keyframes e17_5 { 0%, 15.47% { fill: #0e4429; } 15.88%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e39_0 { 0%, 34.47% { fill: #0e4429; } 34.88%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e39_1 { 0%, 33.77% { fill: #0e4429; } 34.18%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e42_2 { 0%, 37.99% { fill: #0e4429; } 38.40%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e48_6 { 0%, 63.33% { fill: #39d353; } 63.74%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
+    @keyframes e49_0 { 0%, 44.33% { fill: #26a641; } 44.74%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
+    @keyframes e49_1 { 0%, 43.62% { fill: #26a641; } 44.03%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
+    @keyframes e49_2 { 0%, 42.92% { fill: #39d353; } 43.33%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
+    @keyframes e50_1 { 0%, 45.74% { fill: #39d353; } 46.15%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
+    @keyframes e50_2 { 0%, 46.44% { fill: #39d353; } 46.85%, 99.00% { fill: #161b22; } 100% { fill: #39d353; } }
+    @keyframes e50_3 { 0%, 47.14% { fill: #006d32; } 47.55%, 99.00% { fill: #161b22; } 100% { fill: #006d32; } }
+    @keyframes e50_4 { 0%, 47.85% { fill: #0e4429; } 48.26%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e50_5 { 0%, 48.55% { fill: #0e4429; } 48.96%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e50_6 { 0%, 49.25% { fill: #26a641; } 49.66%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
+    @keyframes e51_0 { 0%, 55.59% { fill: #26a641; } 56.00%, 99.00% { fill: #161b22; } 100% { fill: #26a641; } }
+    @keyframes e51_1 { 0%, 54.88% { fill: #0e4429; } 55.29%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e51_3 { 0%, 52.07% { fill: #006d32; } 52.48%, 99.00% { fill: #161b22; } 100% { fill: #006d32; } }
+    @keyframes e51_4 { 0%, 51.37% { fill: #0e4429; } 51.78%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e51_5 { 0%, 50.66% { fill: #0e4429; } 51.07%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e51_6 { 0%, 49.96% { fill: #0e4429; } 50.37%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_0 { 0%, 56.29% { fill: #0e4429; } 56.70%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_1 { 0%, 54.18% { fill: #0e4429; } 54.59%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_2 { 0%, 53.48% { fill: #0e4429; } 53.89%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_3 { 0%, 52.77% { fill: #0e4429; } 53.18%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes g22 { 0%, 37.85% { opacity: 0; } 38.35%, 100% { opacity: 1; } }
+    @keyframes g21 { 0%, 37.83% { opacity: 0; } 38.33%, 100% { opacity: 1; } }
+    @keyframes g20 { 0%, 37.80% { opacity: 0; } 38.30%, 100% { opacity: 1; } }
+    @keyframes g19 { 0%, 37.78% { opacity: 0; } 38.28%, 100% { opacity: 1; } }
+    @keyframes g18 { 0%, 37.75% { opacity: 0; } 38.25%, 100% { opacity: 1; } }
+    @keyframes g17 { 0%, 37.73% { opacity: 0; } 38.23%, 100% { opacity: 1; } }
+    @keyframes g16 { 0%, 37.70% { opacity: 0; } 38.20%, 100% { opacity: 1; } }
+    @keyframes g15 { 0%, 37.68% { opacity: 0; } 38.18%, 100% { opacity: 1; } }
+    @keyframes g14 { 0%, 37.65% { opacity: 0; } 38.15%, 100% { opacity: 1; } }
+    @keyframes g13 { 0%, 37.63% { opacity: 0; } 38.13%, 100% { opacity: 1; } }
+    @keyframes g12 { 0%, 37.60% { opacity: 0; } 38.10%, 100% { opacity: 1; } }
+    @keyframes g11 { 0%, 36.87% { opacity: 0; } 37.37%, 100% { opacity: 1; } }
+    @keyframes g10 { 0%, 36.85% { opacity: 0; } 37.35%, 100% { opacity: 1; } }
+    @keyframes g9 { 0%, 36.82% { opacity: 0; } 37.32%, 100% { opacity: 1; } }
+    @keyframes g8 { 0%, 32.57% { opacity: 0; } 33.07%, 100% { opacity: 1; } }
+    @keyframes g7 { 0%, 29.73% { opacity: 0; } 30.23%, 100% { opacity: 1; } }
+    @keyframes g6 { 0%, 29.71% { opacity: 0; } 30.21%, 100% { opacity: 1; } }
+    @keyframes g5 { 0%, 12.09% { opacity: 0; } 12.59%, 100% { opacity: 1; } }</style>
 <g clip-path="url(#card)"><rect width="875" height="203" fill="url(#bg)"/>
 <text class="t" x="40" y="22">FIREGOD1991</text><text class="s" x="835" y="22" text-anchor="end">SNAKE<tspan class="blink"> ●</tspan></text>
 <text class="m" x="40" y="39">DEC</text>
@@ -436,7 +438,9 @@
 <rect x="805" y="136" width="11" height="11" rx="2" fill="#0e4429" style="animation: e51_6 8.50s linear infinite"/>
 <rect x="820" y="46" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_0 8.50s linear infinite"/>
 <rect x="820" y="61" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_1 8.50s linear infinite"/>
-<rect x="820" y="76" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="820" y="76" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_2 8.50s linear infinite"/>
+<rect x="820" y="91" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_3 8.50s linear infinite"/>
+<rect x="820" y="106" width="11" height="11" rx="2" fill="#161b22"/>
 <g class="seg" style="animation-delay: 1.269s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 1.269s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.212s; animation: crawl 8.50s linear infinite both, g21 8.50s linear infinite both; animation-delay: 1.212s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.154s; animation: crawl 8.50s linear infinite both, g20 8.50s linear infinite both; animation-delay: 1.154s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
@@ -460,8 +464,8 @@
 <g class="seg" style="animation-delay: 0.115s"><rect x="-4.7" y="-4.7" width="9.4" height="9.4" rx="3.6" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.058s"><rect x="-4.8" y="-4.8" width="9.7" height="9.7" rx="3.7" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><rect x="-5.0" y="-5.0" width="10.0" height="10.0" rx="3.8" fill="#a5f3fc" filter="url(#glow)"/><circle cx="2" cy="-2" r="1.1" fill="#0d1117"/><circle cx="2" cy="2" r="1.1" fill="#0d1117"/></g>
-<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">235</text>
-<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">22</text>
+<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">237</text>
+<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">24</text>
 <text class="k" x="340" y="171">LONGEST RUN</text><text class="v" x="340" y="190">8 d</text>
-<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">6 d</text>
+<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">8 d</text>
 </g></svg>
