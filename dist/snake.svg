@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 203" width="875" height="203" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions eaten by a snake</title>
-<desc id="d">237 contributions on 24 days. A snake crawls the contribution grid and eats every lit square.</desc>
+<desc id="d">238 contributions on 25 days. A snake crawls the contribution grid and eats every lit square.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#070a10"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="203" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -9,7 +9,7 @@
     .v { fill: #e6edf3; font-size: 15px; font-weight: 700; }
     .t { fill: #e6edf3; font-size: 12px; font-weight: 700; letter-spacing: 2.6px; }
     .s { fill: #39d353; font-size: 9px; letter-spacing: 2px; }
-    .seg { offset-path: path('M0.5 96.5 L300.5 96.5 L300.5 126.5 L630.5 126.5 L630.5 66.5 L630.5 51.5 L675.5 51.5 L675.5 81.5 L780.5 81.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L795.5 66.5 L795.5 81.5 L795.5 96.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L810.5 111.5 L810.5 96.5 L825.5 96.5 L825.5 81.5 L825.5 66.5 L810.5 66.5 L810.5 51.5 L825.5 51.5 L765.5 51.5 L765.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
+    .seg { offset-path: path('M0.5 96.5 L300.5 96.5 L300.5 126.5 L630.5 126.5 L630.5 66.5 L630.5 51.5 L675.5 51.5 L675.5 81.5 L780.5 81.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L795.5 66.5 L795.5 81.5 L795.5 96.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L810.5 111.5 L810.5 96.5 L825.5 96.5 L825.5 81.5 L825.5 66.5 L810.5 66.5 L810.5 51.5 L825.5 51.5 L825.5 111.5 L765.5 111.5 L765.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 8.50s linear infinite both; }
     @keyframes crawl { 0% { offset-distance: 0%; } 70.59%, 100% { offset-distance: 100%; } }
     .blink { animation: blink 1.4s steps(2, start) infinite; }
     @keyframes blink { to { visibility: hidden; } }
@@ -39,6 +39,7 @@
     @keyframes e52_1 { 0%, 54.18% { fill: #0e4429; } 54.59%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes e52_2 { 0%, 53.48% { fill: #0e4429; } 53.89%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes e52_3 { 0%, 52.77% { fill: #0e4429; } 53.18%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_4 { 0%, 59.11% { fill: #0e4429; } 59.52%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes g22 { 0%, 37.85% { opacity: 0; } 38.35%, 100% { opacity: 1; } }
     @keyframes g21 { 0%, 37.83% { opacity: 0; } 38.33%, 100% { opacity: 1; } }
     @keyframes g20 { 0%, 37.80% { opacity: 0; } 38.30%, 100% { opacity: 1; } }
@@ -440,7 +441,8 @@
 <rect x="820" y="61" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_1 8.50s linear infinite"/>
 <rect x="820" y="76" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_2 8.50s linear infinite"/>
 <rect x="820" y="91" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_3 8.50s linear infinite"/>
-<rect x="820" y="106" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="820" y="106" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_4 8.50s linear infinite"/>
+<rect x="820" y="121" width="11" height="11" rx="2" fill="#161b22"/>
 <g class="seg" style="animation-delay: 1.269s; animation: crawl 8.50s linear infinite both, g22 8.50s linear infinite both; animation-delay: 1.269s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.212s; animation: crawl 8.50s linear infinite both, g21 8.50s linear infinite both; animation-delay: 1.212s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.154s; animation: crawl 8.50s linear infinite both, g20 8.50s linear infinite both; animation-delay: 1.154s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
@@ -464,8 +466,8 @@
 <g class="seg" style="animation-delay: 0.115s"><rect x="-4.7" y="-4.7" width="9.4" height="9.4" rx="3.6" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.058s"><rect x="-4.8" y="-4.8" width="9.7" height="9.7" rx="3.7" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><rect x="-5.0" y="-5.0" width="10.0" height="10.0" rx="3.8" fill="#a5f3fc" filter="url(#glow)"/><circle cx="2" cy="-2" r="1.1" fill="#0d1117"/><circle cx="2" cy="2" r="1.1" fill="#0d1117"/></g>
-<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">237</text>
-<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">24</text>
-<text class="k" x="340" y="171">LONGEST RUN</text><text class="v" x="340" y="190">8 d</text>
-<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">8 d</text>
+<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">238</text>
+<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">25</text>
+<text class="k" x="340" y="171">LONGEST RUN</text><text class="v" x="340" y="190">9 d</text>
+<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">9 d</text>
 </g></svg>
