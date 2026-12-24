@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875 203" width="875" height="203" role="img" aria-labelledby="t d">
 <title id="t">Firegod1991: a year of contributions eaten by a snake</title>
-<desc id="d">261 contributions on 37 days. A snake crawls the contribution grid and eats every lit square.</desc>
+<desc id="d">264 contributions on 38 days. A snake crawls the contribution grid and eats every lit square.</desc>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#070a10"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><clipPath id="card"><rect width="875" height="203" rx="12"/></clipPath></defs>
 <style>
     text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
@@ -9,7 +9,7 @@
     .v { fill: #e6edf3; font-size: 15px; font-weight: 700; }
     .t { fill: #e6edf3; font-size: 12px; font-weight: 700; letter-spacing: 2.6px; }
     .s { fill: #39d353; font-size: 9px; letter-spacing: 2px; }
-    .seg { offset-path: path('M0.5 96.5 L270.5 96.5 L270.5 126.5 L600.5 126.5 L600.5 66.5 L600.5 51.5 L645.5 51.5 L645.5 81.5 L750.5 81.5 L750.5 66.5 L750.5 51.5 L765.5 51.5 L765.5 66.5 L765.5 81.5 L765.5 96.5 L765.5 111.5 L765.5 126.5 L765.5 141.5 L780.5 141.5 L780.5 126.5 L780.5 111.5 L780.5 96.5 L795.5 96.5 L795.5 81.5 L795.5 66.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L810.5 51.5 L810.5 66.5 L810.5 81.5 L810.5 96.5 L810.5 111.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L825.5 126.5 L825.5 81.5 L825.5 66.5 L825.5 51.5 L735.5 51.5 L735.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 9.32s linear infinite both; }
+    .seg { offset-path: path('M0.5 96.5 L270.5 96.5 L270.5 126.5 L600.5 126.5 L600.5 66.5 L600.5 51.5 L645.5 51.5 L645.5 81.5 L750.5 81.5 L750.5 66.5 L750.5 51.5 L765.5 51.5 L765.5 66.5 L765.5 81.5 L765.5 96.5 L765.5 111.5 L765.5 126.5 L765.5 141.5 L780.5 141.5 L780.5 126.5 L780.5 111.5 L780.5 96.5 L795.5 96.5 L795.5 81.5 L795.5 66.5 L780.5 66.5 L780.5 51.5 L795.5 51.5 L810.5 51.5 L810.5 66.5 L810.5 81.5 L810.5 96.5 L810.5 111.5 L795.5 111.5 L795.5 126.5 L795.5 141.5 L810.5 141.5 L810.5 126.5 L825.5 126.5 L825.5 96.5 L825.5 81.5 L825.5 66.5 L825.5 51.5 L735.5 51.5 L735.5 141.5 L920.0 141.5'); offset-rotate: 0deg; animation: crawl 9.32s linear infinite both; }
     @keyframes crawl { 0% { offset-distance: 0%; } 73.19%, 100% { offset-distance: 100%; } }
     .blink { animation: blink 1.4s steps(2, start) infinite; }
     @keyframes blink { to { visibility: hidden; } }
@@ -52,6 +52,7 @@
     @keyframes e52_0 { 0%, 58.15% { fill: #0e4429; } 58.56%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes e52_1 { 0%, 57.53% { fill: #0e4429; } 57.94%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes e52_2 { 0%, 56.91% { fill: #0e4429; } 57.32%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
+    @keyframes e52_3 { 0%, 56.29% { fill: #0e4429; } 56.70%, 99.00% { fill: #161b22; } 100% { fill: #0e4429; } }
     @keyframes g22 { 0%, 31.55% { opacity: 0; } 32.05%, 100% { opacity: 1; } }
     @keyframes g21 { 0%, 31.55% { opacity: 0; } 32.05%, 100% { opacity: 1; } }
     @keyframes g20 { 0%, 31.55% { opacity: 0; } 32.05%, 100% { opacity: 1; } }
@@ -451,7 +452,8 @@
 <rect x="820" y="46" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_0 9.32s linear infinite"/>
 <rect x="820" y="61" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_1 9.32s linear infinite"/>
 <rect x="820" y="76" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_2 9.32s linear infinite"/>
-<rect x="820" y="91" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="820" y="91" width="11" height="11" rx="2" fill="#0e4429" style="animation: e52_3 9.32s linear infinite"/>
+<rect x="820" y="106" width="11" height="11" rx="2" fill="#161b22"/>
 <g class="seg" style="animation-delay: 1.269s; animation: crawl 9.32s linear infinite both, g22 9.32s linear infinite both; animation-delay: 1.269s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.212s; animation: crawl 9.32s linear infinite both, g21 9.32s linear infinite both; animation-delay: 1.212s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
 <g class="seg" style="animation-delay: 1.154s; animation: crawl 9.32s linear infinite both, g20 9.32s linear infinite both; animation-delay: 1.154s"><rect x="-2.9" y="-2.9" width="5.8" height="5.8" rx="2.2" fill="#6366f1"/></g>
@@ -475,8 +477,8 @@
 <g class="seg" style="animation-delay: 0.115s"><rect x="-4.7" y="-4.7" width="9.4" height="9.4" rx="3.6" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.058s"><rect x="-4.8" y="-4.8" width="9.7" height="9.7" rx="3.7" fill="#22d3ee" filter="url(#glow)"/></g>
 <g class="seg" style="animation-delay: 0.000s"><rect x="-5.0" y="-5.0" width="10.0" height="10.0" rx="3.8" fill="#a5f3fc" filter="url(#glow)"/><circle cx="2" cy="-2" r="1.1" fill="#0d1117"/><circle cx="2" cy="2" r="1.1" fill="#0d1117"/></g>
-<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">261</text>
-<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">37</text>
-<text class="k" x="340" y="171">LONGEST RUN</text><text class="v" x="340" y="190">21 d</text>
-<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">21 d</text>
+<text class="k" x="40" y="171">CONTRIBUTIONS</text><text class="v" x="40" y="190">264</text>
+<text class="k" x="190" y="171">DAYS SHIPPED</text><text class="v" x="190" y="190">38</text>
+<text class="k" x="340" y="171">LONGEST RUN</text><text class="v" x="340" y="190">22 d</text>
+<text class="k" x="490" y="171">CURRENT RUN</text><text class="v" x="490" y="190">22 d</text>
 </g></svg>
